@@ -64,4 +64,4 @@ Your Habits:
 
 👤 Author
 
-Khun Thura Htet ChaingCS50P Final Project
+Khun Thura Htet CS50P Final Project
